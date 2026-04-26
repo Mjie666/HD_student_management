@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    url: jdbc:mysql:///student_db?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai
+    username: root
+    password: qwerddjj
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+mybatis:
+    configuration:
+      map-underscore-to-camel-case: true
+    mapper-locations: classpath:mapper/*.xml
