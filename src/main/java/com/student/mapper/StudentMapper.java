@@ -15,6 +15,6 @@ public interface StudentMapper {
     @Delete("delete from student where id=#{id}")
     int delete(Integer id);
 
-    @Update("update student set name=#{name},gender=#{gender},age=#{age},class_name=#{ className} where id=#{id}")
+    @Update("update student set name=#{name},gender=#{gender},age=#{age},class_name=#{className} where id=#{id}")
     int update(Student student);
 }
